@@ -1,0 +1,73 @@
+/*
+Theme Name: Shoestore - BSIS Project by Janeth M. Cajara
+Theme URI: http://localhost/shoestore
+Author: Janeth M. Cajara
+Author URI: https://example.com
+Description: Custom WordPress theme based on Colorlib Footwear Bootstrap 4 template for BSIS student project shoe store website. Fully responsive with product listings, about, contact.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: shoestore
+Tags: bootstrap, responsive, e-commerce, shoes, one-column, custom-menu, custom-logo
+*/
+
+/* Import template styles from local dirs */
+@import url('./css/style.css');
+@import url('./css/animate.css');
+@import url('./css/bootstrap.min.css');
+@import url('./css/icomoon.css');
+@import url('./css/ionicons.min.css');
+@import url('./css/magnific-popup.css');
+@import url('./css/flexslider.css');
+@import url('./css/owl.carousel.min.css');
+@import url('./css/owl.theme.default.min.css');
+@import url('./css/bootstrap-datepicker.css');
+@import url('./fonts/flaticon/font/flaticon.css');
+
+/* Custom WP styles */
+body {
+	font-family: 'Montserrat', sans-serif;
+}
+
+.colorlib-logo a {
+	color: #000 !important;
+	font-weight: bold;
+	font-size: 24px;
+}
+
+.intro {
+	font-family: 'Rokkitt', serif;
+}
+
+.product-entry .price {
+	color: #f39c12;
+	font-weight: bold;
+}
+
+/* Fix loader - prevent stuck loading */
+.colorlib-loader {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #fff;
+    z-index: 999999;
+    display: none !important;
+}
+
+.js-gotop {
+    display: block !important;
+}
+
+/* Ensure sliders init */
+.flexslider, .owl-carousel2 {
+    opacity: 1 !important;
+}
+
+/* Ensure responsiveness */
+@media (max-width: 768px) {
+	.slider-text {
+		padding: 2rem 0;
+	}
+}
